@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desire Enenche | Branding Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF3366;
+            --primary-dark: #E61E4D;
+            --secondary: #7928CA;
+            --dark: #0A0A0A;
+            --dark-2: #111111;
+            --text: #FFFFFF;
+            --text-dim: #AAAAAA;
+            --gradient-1: linear-gradient(135deg, var(--primary), var(--secondary));
+            --shadow-md: 0 10px 40px rgba(255,51,102,0.2);
+            --border-radius-md: 24px;
+            --transition: all 0.4s ease;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-decoration: none;
+            color: var(--text);
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .back-home {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+
+        .back-home:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translateX(-5px);
+        }
+
+        .back-home i {
+            margin-right: 8px;
+        }
+
+        .category-header {
+            padding: 150px 40px 60px;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--dark), var(--dark-2));
+        }
+
+        .category-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 20px;
+        }
+
+        .accent-text {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .category-desc {
+            font-size: 1.25rem;
+            color: var(--text-dim);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .category-gallery {
+            padding: 60px 40px 100px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .category-item {
+            position: relative;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            aspect-ratio: 1/1;
+            cursor: pointer;
+        }
+
+        .category-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s;
+        }
+
+        .category-item:hover .category-img {
+            transform: scale(1.1);
+        }
+
+        .category-item-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            padding: 30px;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .category-item:hover .category-item-overlay {
+            transform: translateY(0);
+        }
+
+        .category-item-overlay h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .category-item-overlay p {
+            color: var(--text-dim);
+        }
+
+        .back-to-portfolio {
+            text-align: center;
+            padding: 40px 40px 80px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            background: var(--gradient-1);
+            color: var(--text);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn i {
+            margin-right: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                padding: 0 20px;
+            }
+            
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .category-header {
+                padding: 120px 20px 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">DESIRE<span>ENENCHE</span></a>
+            </div>
+            <a href="index.html#work" class="back-home"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+        </div>
+    </nav>
+
+    <section class="category-header">
+        <h1 class="category-title">Branding <span class="accent-text">Portfolio</span></h1>
+        <p class="category-desc">Complete identity systems that tell your brand's story</p>
+    </section>
+
+    <section class="category-gallery">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxe Cosmetics" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>Luxe Cosmetics</h3>
+                        <p>Complete brand identity including logo, packaging, and web assets</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Noir Bistro" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>Noir Bistro</h3>
+                        <p>Restaurant branding with menu design and interior signage</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1600132806608-23144b4e1d36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="EcoWear" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>EcoWear</h3>
+                        <p>Sustainable fashion brand identity and lookbook design</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="TechFlow" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>TechFlow</h3>
+                        <p>B2B tech company rebrand and conference materials</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bloom" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>Bloom Floral</h3>
+                        <p>Florist brand with custom packaging and stationery</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1600573472590-bcb22a2e9f6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="FitLife" class="category-img">
+                    <div class="category-item-overlay">
+                        <h3>FitLife Gym</h3>
+                        <p>Gym brand identity with merchandise and app design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="back-to-portfolio">
+        <a href="index.html#work" class="btn"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Path Test</title>
+</head>
+<body>
+    <h1>🔍 TESTING IMAGE PATHS</h1>
+    
+    <h2>Test 1: Images folder</h2>
+    <img src="images/about.jpg" style="max-width: 300px; border: 3px solid red;">
+    <p>If you see your image above with RED border → Path is: <strong>images/about.jpg</strong> ✅</p>
+    <p>If you see broken image → Path is wrong ❌</p>
+    
+    <hr>
+    
+    <h2>Test 2: Same folder</h2>
+    <img src="about.jpg" style="max-width: 300px; border: 3px solid blue;">
+    <p>If you see your image above with BLUE border → Path is: <strong>about.jpg</strong> ✅</p>
+    <p>If you see broken image → Image not in same folder ❌</p>
+    
+    <hr>
+    
+    <h2>Test 3: Check if image exists</h2>
+    <p>Your image should be here: <strong>C:\Users\YourName\Desktop\your-portfolio-folder\images\about.jpg</strong></p>
+    <p>Go to that folder and make sure the file is there!</p>
+</body>
+</html>
